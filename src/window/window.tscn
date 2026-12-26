@@ -43,6 +43,13 @@ texture = SubResource("GradientTexture2D_ddx2d")
 [node name="Controls" type="Panel" parent="." unique_id=534908682]
 offset_right = 1151.0
 offset_bottom = 40.0
+mouse_filter = 2
+
+[node name="MoveBar" type="Control" parent="Controls" unique_id=139035986]
+anchors_preset = 0
+offset_left = 45.0
+offset_right = 972.0
+offset_bottom = 40.0
 
 [node name="CloseButton" type="TextureButton" parent="Controls" unique_id=324810429]
 layout_mode = 0
@@ -84,12 +91,6 @@ texture_normal = SubResource("GradientTexture2D_tmt5v")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="MoveBar" type="Control" parent="Controls" unique_id=139035986]
-anchors_preset = 0
-offset_left = 45.0
-offset_right = 972.0
-offset_bottom = 40.0
-
 [node name="Title" type="Label" parent="." unique_id=782618830]
 offset_left = 59.0
 offset_top = 8.0
@@ -102,6 +103,7 @@ position = Vector2(21, 19)
 scale = Vector2(0.328125, 0.328125)
 texture = SubResource("GradientTexture2D_5j0tb")
 
+[connection signal="gui_input" from="Controls/MoveBar" to="." method="_on_move_bar_gui_input"]
 [connection signal="button_down" from="Controls/CloseButton" to="." method="_on_close_button_button_down"]
 [connection signal="button_down" from="Controls/RestoreButton" to="." method="_on_restore_button_button_down"]
 [connection signal="button_down" from="Controls/MinimizeButton" to="." method="_on_minimize_button_button_down"]
