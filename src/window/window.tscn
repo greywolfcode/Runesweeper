@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://gb4i5j60j4qo"]
+
+[sub_resource type="Gradient" id="Gradient_5j0tb"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_0npdx"]
+gradient = SubResource("Gradient_5j0tb")
+
+[sub_resource type="Gradient" id="Gradient_vrd5k"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_u8io4"]
+gradient = SubResource("Gradient_vrd5k")
+
+[sub_resource type="Gradient" id="Gradient_0npdx"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_fv8kw"]
+gradient = SubResource("Gradient_0npdx")
+
+[sub_resource type="Gradient" id="Gradient_tmt5v"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_tmt5v"]
+gradient = SubResource("Gradient_tmt5v")
+
+[sub_resource type="Gradient" id="Gradient_u8io4"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_5j0tb"]
+gradient = SubResource("Gradient_u8io4")
+
+[node name="Window" type="Node2D" unique_id=1385837749]
+
+[node name="Controls" type="Panel" parent="." unique_id=534908682]
+offset_right = 1151.0
+offset_bottom = 40.0
+
+[node name="CloseButton" type="TextureButton" parent="Controls" unique_id=324810429]
+layout_mode = 0
+offset_left = 1114.0
+offset_top = 3.0
+offset_right = 1148.0
+offset_bottom = 38.0
+texture_normal = SubResource("GradientTexture2D_0npdx")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="RestoreButton" type="TextureButton" parent="Controls" unique_id=1238480063]
+layout_mode = 0
+offset_left = 1061.0
+offset_top = 7.0
+offset_right = 1099.0
+offset_bottom = 34.0
+texture_normal = SubResource("GradientTexture2D_u8io4")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="MinimizeButton" type="TextureButton" parent="Controls" unique_id=173486945]
+layout_mode = 0
+offset_left = 1019.0
+offset_top = 7.0
+offset_right = 1043.0
+offset_bottom = 29.0
+texture_normal = SubResource("GradientTexture2D_fv8kw")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="QuestionButton" type="TextureButton" parent="Controls" unique_id=1287053275]
+layout_mode = 0
+offset_left = 983.0
+offset_top = 7.0
+offset_right = 1005.0
+offset_bottom = 29.0
+texture_normal = SubResource("GradientTexture2D_tmt5v")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Title" type="Label" parent="." unique_id=782618830]
+offset_left = 59.0
+offset_top = 8.0
+offset_right = 160.0
+offset_bottom = 31.0
+text = "Window Title"
+
+[node name="WindowIcon" type="Sprite2D" parent="." unique_id=1938912653]
+position = Vector2(21, 19)
+scale = Vector2(0.328125, 0.328125)
+texture = SubResource("GradientTexture2D_5j0tb")
