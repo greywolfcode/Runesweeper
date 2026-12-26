@@ -18,13 +18,13 @@ func _on_close_button_button_down() -> void:
 
 
 func _on_restore_button_button_down() -> void:
-	if DisplayServer.window_get_mode() == DisplayServer.WINDOW_MODE_MAXIMIZED:
-		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)
+	if get_window().mode  == Window.MODE_MAXIMIZED:
+		get_window().mode = Window.MODE_WINDOWED
 	else:
-		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_MAXIMIZED)
+		get_window().mode = Window.MODE_MAXIMIZED
 
 func _on_minimize_button_button_down() -> void:
-	DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_MINIMIZED)
+	get_window().mode = Window.MODE_MINIMIZED
 
 
 func _on_question_button_button_down() -> void:
